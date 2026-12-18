@@ -5,6 +5,7 @@
 - 国外常用应用/服务 → `proxy`（代理）
 - 国内常用应用/服务、国内 IP、局域网、私有域名 → `direct`（直连）
 - 未命中任何规则的流量 → `final, proxy`（兜底代理）
+- 另附 `proxy-foreign.list`：国外常用服务**独立代理规则列表**（34 个分组、3,595 条，全部固定 `proxy`），可直接作为 QX 远程分流资源引用
 
 规则只使用 QX 内置策略 `proxy` / `direct` / `reject`，不绑定任何节点名或订阅；不含去广告、不含重写、不含 MITM，导入后按需选择自己的节点即可使用。
 
@@ -20,6 +21,7 @@
 | `filter-snippet.conf` | 仅含 `[filter_remote]` 与 `[filter_local]` 两段。**推荐**把这两段合并进你现有的 QX 配置，保留原有的节点、DNS、策略组等设置。 |
 | `direct-cn.list` | 本地国内直连域名列表（454 条 `HOST-SUFFIX`，不含 IP），对应配置里的本地直连段，可用于参考或单独引用。 |
 | `proxy-core.list` | 本地国外核心代理域名列表（287 条 `HOST-SUFFIX`，不含 IP），对应配置里的本地代理段。 |
+| `proxy-foreign.list` | **独立的国外常用服务代理规则列表**（34 个分组、3,595 条：3,463 条域名/UA + 132 条 IP/ASN，全部为 `proxy`）：YouTube、Telegram、Instagram、Google、GitHub、Spotify、X、Facebook、WhatsApp、Netflix、Disney+、OpenAI、Claude、Microsoft、PayPal 等；可直接作为 QX 远程分流资源引用，用法见方式 D。 |
 | `build.mjs` | 生成脚本：修改其中的分组或远程列表后运行 `node build.mjs`，会重新生成上述配置与 `manifest.json`。 |
 | `manifest.json` | 生成清单：本地/远程条数、分组内容、本地直连与代理的重叠检查结果。 |
 | `validate.mjs` | 校验脚本：实际下载 45 个远程规则源，检查 HTTP 状态、规则语法、规则类型、顺序和本地冲突，并输出 `validation-report.json`。 |
@@ -68,6 +70,35 @@
 ### 方式 C：只采用远程规则
 
 在现有配置的 `[filter_remote]` 顶部，按 `filter-snippet.conf` 中的顺序粘贴 45 行远程规则；在 `[filter_local]` 末尾保留 `final, proxy`，可按需追加 `filter-snippet.conf` 中 `final` 之前的本地规则。只采用远程规则时，国内直连完全由 `CN-Domain.list` 负责，国外应用由 Blink / blackmatrix7 列表负责。
+
+### 方式 D：单独使用国外分流规则（`proxy-foreign.list`）
+
+`proxy-foreign.list` 把国外常用服务单独整理成一份纯规则列表，共 **34 个分组、3,595 条规则**（3,463 条域名/UA + 132 条 IP/ASN），每条规则第三列固定为 `proxy`，不依赖任何自定义策略组或节点名。
+
+远程分流资源链接（任选其一）：
+
+- raw：`https://raw.githubusercontent.com/contact9527-prog/qx-rules/main/proxy-foreign.list`
+- jsDelivr：`https://cdn.jsdelivr.net/gh/contact9527-prog/qx-rules@main/proxy-foreign.list`
+
+用法：
+
+1. **加入现有配置（推荐，保留原有国内直连与兜底）**：在 `[filter_remote]` 的**最前面**（至少排在国内直连列表 `CN-Domain` 之前）加入下面一行，然后保存并更新远程资源：
+
+   ```
+   https://raw.githubusercontent.com/contact9527-prog/qx-rules/main/proxy-foreign.list, tag=Foreign-Proxy, force-policy=proxy, update-interval=86400, opt-parser=false, enabled=true
+   ```
+
+2. **或在 Quantumult X 内添加远程分流资源**：在“配置 → 分流/资源”中新增远程分流，填入上面的 raw 或 jsDelivr 链接，策略选 `proxy`（或保持规则内的 `proxy`），并把该资源移到国内直连规则之前。
+3. **只想要“列表内国外服务走代理、其余直连”**：把 `[filter_local]` 的兜底改成 `final, direct`（已有主配置时按原兜底保持不变）。列表未收录的国外网站会继续走兜底，按需补充即可。
+
+分组与条数（括号内为“域名/UA + IP/ASN”）：YouTube 196（193+3）、Telegram 54（26+28）、Instagram 4、Threads 2、Google 719（714+5）、GitHub 72、Spotify 34（32+2）、X (Twitter) 36（28+8）、Facebook 585（547+38）、WhatsApp 11、Discord 29、Reddit 8、LinkedIn 12、Pinterest 23、Slack 11、LINE 37（21+16）、Netflix 39、Disney+ 178、HBO Max 51、Hulu 59、Prime Video 30、TikTok 95、Twitch 49（37+12）、Steam 84（72+12）、Epic Games 15、OpenAI / ChatGPT 35（32+3）、Anthropic / Claude 4、Google Gemini 13、GitHub Copilot 51（47+4）、AI 服务汇总 92（91+1）、Microsoft 712、PayPal 248、Notion 6、Figma 1。合计 **3,595 条**。
+
+顺序与注意事项：
+
+- 每个分组先列域名/UA 规则（`HOST`、`HOST-SUFFIX`、`HOST-KEYWORD`、`HOST-WILDCARD`、`USER-AGENT`），全部 `IP-CIDR`、`IP6-CIDR`、`IP-ASN` 规则按服务分组统一放在文件末尾；QX 会优先评估域名类规则，避免 IP 规则抢先命中。
+- 同一服务内部已去重；跨服务重叠的条目保留，方便每个分组单独阅读；所有分组策略一致为 `proxy`，重叠不影响结果。
+- Netflix 仅保留 39 条域名规则，未合并其 400+ 条 IP 段，避免规则膨胀和 CDN 误伤；Telegram、Google、Facebook 等保留了来源中的 IP/ASN 段。
+- 规则来自 `byyoshen/Blink` 与 `blackmatrix7/ios_rule_script` 的 Quantumult X 规则；来源中的策略占位符已统一改写为 `proxy`。
 
 ---
 
