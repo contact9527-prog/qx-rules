@@ -1,0 +1,249 @@
+{
+  "generatedAt": "2026-12-18T02:58:19.734Z",
+  "counts": {
+    "remoteAppsBlink": 24,
+    "remoteAppsBlackmatrix7": 9,
+    "remoteIpsBlink": 8,
+    "remoteCnIps": 2,
+    "localCnDomains": 454,
+    "localForeignDomains": 287
+  },
+  "localCnDuplicatesPruned": [],
+  "localForeignDuplicatesPruned": [],
+  "overlapCnForeign": [],
+  "remoteApps": [
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/AI-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Google-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/YouTube-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/GitHub-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Telegram-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/X-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Facebook-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Instagram-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Threads-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/WhatsApp-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Netflix-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Disney-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "HBO Max",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/HBO-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Hulu-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Prime Video",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/PrimeVideo-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/ParamountPlus-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Spotify-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/TikTok-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Twitch-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Steam-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "LINE",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/LINE-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/PayPal-nonip.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Suno",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Suno-domainset.conf",
+      "policy": "proxy"
+    },
+    {
+      "name": "Siri AI",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/SiriAI-domainset.conf",
+      "policy": "proxy"
+    }
+  ],
+  "remoteBm7": [
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Discord",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/LinkedIn/LinkedIn.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Slack",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Figma",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinterest/Pinterest.list",
+      "policy": "proxy"
+    },
+    {
+      "name": "Epic",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Epic/Epic.list",
+      "policy": "proxy"
+    }
+  ],
+  "remoteCn": [
+    {
+      "tag": "CN-Domain",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ChinaDomain.list",
+      "policy": "direct"
+    },
+    {
+      "tag": "Global-CDN",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/CDN.list",
+      "policy": "proxy"
+    }
+  ],
+  "remoteIps": [
+    {
+      "tag": "AI-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/AI-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Google-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Google-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Telegram-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Telegram-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "X-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/X-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Facebook-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Facebook-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Netflix-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Netflix-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Spotify-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Spotify-ip.conf",
+      "policy": "proxy"
+    },
+    {
+      "tag": "Twitch-IP",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Twitch-ip.conf",
+      "policy": "proxy"
+    }
+  ],
+  "remoteIpsTail": [
+    {
+      "tag": "CN-IP",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ChinaIP.list",
+      "policy": "direct"
+    },
+    {
+      "tag": "LAN",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Lan.list",
+      "policy": "direct"
+    }
+  ]
+}
