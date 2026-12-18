@@ -1,0 +1,1223 @@
+{
+  "generatedAt": "2026-12-18T03:00:10.597Z",
+  "proxyUsed": "http://127.0.0.1:7897",
+  "checks": [
+    {
+      "name": "file:qx-split.conf",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "file:filter-snippet.conf",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "file:direct-cn.list",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "file:proxy-core.list",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "file:manifest.json",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "file:build.mjs",
+      "status": "PASS",
+      "detail": "存在"
+    },
+    {
+      "name": "section:general",
+      "status": "PASS",
+      "detail": "3 行"
+    },
+    {
+      "name": "section:dns",
+      "status": "PASS",
+      "detail": "1 行"
+    },
+    {
+      "name": "section:policy",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:filter_remote",
+      "status": "PASS",
+      "detail": "45 行"
+    },
+    {
+      "name": "section:filter_local",
+      "status": "PASS",
+      "detail": "758 行"
+    },
+    {
+      "name": "section:rewrite_local",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:rewrite_remote",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:server_remote",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:server_local",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:task_local",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:http_backend",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "section:mitm",
+      "status": "PASS",
+      "detail": "0 行"
+    },
+    {
+      "name": "snippet-section:filter_remote",
+      "status": "PASS",
+      "detail": "45 行"
+    },
+    {
+      "name": "snippet-section:filter_local",
+      "status": "PASS",
+      "detail": "758 行"
+    },
+    {
+      "name": "filter_local:final",
+      "status": "PASS",
+      "detail": "final, proxy"
+    },
+    {
+      "name": "filter_local:final-position",
+      "status": "PASS",
+      "detail": "final 位于本段末尾"
+    },
+    {
+      "name": "filter_local:rules",
+      "status": "PASS",
+      "detail": "758 行，无重复/格式问题"
+    },
+    {
+      "name": "filter_local:policy-conflicts",
+      "status": "PASS",
+      "detail": "无直连/代理后缀包含关系冲突"
+    },
+    {
+      "name": "filter_remote:sync",
+      "status": "PASS",
+      "detail": "完整配置与片段中的远程条目一致"
+    },
+    {
+      "name": "filter_local:sync",
+      "status": "PASS",
+      "detail": "完整配置与片段中的本地规则一致"
+    },
+    {
+      "name": "remote:app-AI",
+      "status": "PASS",
+      "detail": "91 条（IP 0 / 非 IP 91），3358 字节"
+    },
+    {
+      "name": "remote:app-Google",
+      "status": "PASS",
+      "detail": "23 条（IP 0 / 非 IP 23），869 字节"
+    },
+    {
+      "name": "remote:app-YouTube",
+      "status": "PASS",
+      "detail": "14 条（IP 0 / 非 IP 14），638 字节"
+    },
+    {
+      "name": "remote:app-GitHub",
+      "status": "PASS",
+      "detail": "66 条（IP 0 / 非 IP 66），3241 字节"
+    },
+    {
+      "name": "remote:app-Telegram",
+      "status": "PASS",
+      "detail": "25 条（IP 0 / 非 IP 25），960 字节"
+    },
+    {
+      "name": "remote:app-X",
+      "status": "PASS",
+      "detail": "27 条（IP 0 / 非 IP 27），1046 字节"
+    },
+    {
+      "name": "remote:app-Facebook",
+      "status": "PASS",
+      "detail": "545 条（IP 0 / 非 IP 545），19251 字节"
+    },
+    {
+      "name": "remote:app-Instagram",
+      "status": "PASS",
+      "detail": "3 条（IP 0 / 非 IP 3），289 字节"
+    },
+    {
+      "name": "remote:app-Threads",
+      "status": "PASS",
+      "detail": "2 条（IP 0 / 非 IP 2），250 字节"
+    },
+    {
+      "name": "remote:app-WhatsApp",
+      "status": "PASS",
+      "detail": "11 条（IP 0 / 非 IP 11），554 字节"
+    },
+    {
+      "name": "remote:app-Netflix",
+      "status": "PASS",
+      "detail": "32 条（IP 0 / 非 IP 32），1355 字节"
+    },
+    {
+      "name": "remote:app-Disney",
+      "status": "PASS",
+      "detail": "173 条（IP 0 / 非 IP 173），6492 字节"
+    },
+    {
+      "name": "remote:app-HBOMax",
+      "status": "PASS",
+      "detail": "49 条（IP 0 / 非 IP 49），2003 字节"
+    },
+    {
+      "name": "remote:app-Hulu",
+      "status": "PASS",
+      "detail": "59 条（IP 0 / 非 IP 59），2189 字节"
+    },
+    {
+      "name": "remote:app-PrimeVideo",
+      "status": "PASS",
+      "detail": "26 条（IP 0 / 非 IP 26），1161 字节"
+    },
+    {
+      "name": "remote:app-Paramount",
+      "status": "PASS",
+      "detail": "20 条（IP 0 / 非 IP 20），847 字节"
+    },
+    {
+      "name": "remote:app-Spotify",
+      "status": "PASS",
+      "detail": "27 条（IP 0 / 非 IP 27），1196 字节"
+    },
+    {
+      "name": "remote:app-TikTok",
+      "status": "PASS",
+      "detail": "81 条（IP 0 / 非 IP 81），2925 字节"
+    },
+    {
+      "name": "remote:app-Twitch",
+      "status": "PASS",
+      "detail": "37 条（IP 0 / 非 IP 37），1650 字节"
+    },
+    {
+      "name": "remote:app-Steam",
+      "status": "PASS",
+      "detail": "41 条（IP 0 / 非 IP 41），1733 字节"
+    },
+    {
+      "name": "remote:app-LINE",
+      "status": "PASS",
+      "detail": "20 条（IP 0 / 非 IP 20），842 字节"
+    },
+    {
+      "name": "remote:app-PayPal",
+      "status": "PASS",
+      "detail": "246 条（IP 0 / 非 IP 246），9029 字节"
+    },
+    {
+      "name": "remote:app-Suno",
+      "status": "PASS",
+      "detail": "2 条（IP 0 / 非 IP 2），240 字节"
+    },
+    {
+      "name": "remote:app-SiriAI",
+      "status": "PASS",
+      "detail": "21 条（IP 0 / 非 IP 21），1009 字节"
+    },
+    {
+      "name": "remote:app-Microsoft",
+      "status": "PASS",
+      "detail": "712 条（IP 0 / 非 IP 712），27681 字节"
+    },
+    {
+      "name": "remote:app-Discord",
+      "status": "PASS",
+      "detail": "29 条（IP 0 / 非 IP 29），1248 字节"
+    },
+    {
+      "name": "remote:app-Reddit",
+      "status": "PASS",
+      "detail": "8 条（IP 0 / 非 IP 8），464 字节"
+    },
+    {
+      "name": "remote:app-LinkedIn",
+      "status": "PASS",
+      "detail": "12 条（IP 0 / 非 IP 12），589 字节"
+    },
+    {
+      "name": "remote:app-Slack",
+      "status": "PASS",
+      "detail": "11 条（IP 0 / 非 IP 11），510 字节"
+    },
+    {
+      "name": "remote:app-Notion",
+      "status": "PASS",
+      "detail": "6 条（IP 0 / 非 IP 6），367 字节"
+    },
+    {
+      "name": "remote:app-Figma",
+      "status": "PASS",
+      "detail": "1 条（IP 0 / 非 IP 1），180 字节"
+    },
+    {
+      "name": "remote:app-Pinterest",
+      "status": "PASS",
+      "detail": "23 条（IP 0 / 非 IP 23），976 字节"
+    },
+    {
+      "name": "remote:app-Epic",
+      "status": "PASS",
+      "detail": "15 条（IP 0 / 非 IP 15），631 字节"
+    },
+    {
+      "name": "remote:CN-Domain",
+      "status": "PASS",
+      "detail": "14605 条（IP 329 / 非 IP 14276），546914 字节"
+    },
+    {
+      "name": "remote:Global-CDN",
+      "status": "PASS",
+      "detail": "4783 条（IP 0 / 非 IP 4783），142630 字节"
+    },
+    {
+      "name": "remote:AI-IP",
+      "status": "PASS",
+      "detail": "1 条（IP 1 / 非 IP 0），207 字节"
+    },
+    {
+      "name": "remote:Google-IP",
+      "status": "PASS",
+      "detail": "2 条（IP 2 / 非 IP 0），239 字节"
+    },
+    {
+      "name": "remote:Telegram-IP",
+      "status": "PASS",
+      "detail": "17 条（IP 17 / 非 IP 0），717 字节"
+    },
+    {
+      "name": "remote:X-IP",
+      "status": "PASS",
+      "detail": "8 条（IP 8 / 非 IP 0），424 字节"
+    },
+    {
+      "name": "remote:Facebook-IP",
+      "status": "PASS",
+      "detail": "35 条（IP 35 / 非 IP 0），1281 字节"
+    },
+    {
+      "name": "remote:Netflix-IP",
+      "status": "PASS",
+      "detail": "434 条（IP 434 / 非 IP 0），14290 字节"
+    },
+    {
+      "name": "remote:Spotify-IP",
+      "status": "PASS",
+      "detail": "1 条（IP 1 / 非 IP 0），213 字节"
+    },
+    {
+      "name": "remote:Twitch-IP",
+      "status": "PASS",
+      "detail": "12 条（IP 12 / 非 IP 0），548 字节"
+    },
+    {
+      "name": "remote:CN-IP",
+      "status": "PASS",
+      "detail": "5145 条（IP 5145 / 非 IP 0），166397 字节"
+    },
+    {
+      "name": "remote:LAN",
+      "status": "PASS",
+      "detail": "14 条（IP 11 / 非 IP 3），368 字节"
+    },
+    {
+      "name": "ordering:domain-lists-no-ip",
+      "status": "PASS",
+      "detail": "34 个域名/应用远程列表均不含 IP 规则"
+    },
+    {
+      "name": "ordering:ip-after-domains",
+      "status": "PASS",
+      "detail": "最后一个纯域名代理列表 #33 在第一个纯 IP 列表 #36 之前"
+    },
+    {
+      "name": "ordering:cn-domain-position",
+      "status": "PASS",
+      "detail": "CN-Domain 位于 #34（域名应用之后、IP 列表之前）"
+    },
+    {
+      "name": "ordering:cn-ip-position",
+      "status": "PASS",
+      "detail": "CN-IP 位于 #44（CDN 之后）"
+    },
+    {
+      "name": "manifest:counts",
+      "status": "PASS",
+      "detail": "localCN=454, localProxy=287"
+    },
+    {
+      "name": "manifest:overlap",
+      "status": "PASS",
+      "detail": "本地直连/代理无重叠"
+    },
+    {
+      "name": "manifest:remote-total",
+      "status": "PASS",
+      "detail": "45 条"
+    }
+  ],
+  "remotes": [
+    {
+      "index": 1,
+      "tag": "app-AI",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/AI-nonip.conf",
+      "enabled": true,
+      "bytes": 3358,
+      "rules": 91,
+      "counts": {
+        "HOST": 27,
+        "HOST-SUFFIX": 62,
+        "HOST-KEYWORD": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 91,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 2,
+      "tag": "app-Google",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Google-nonip.conf",
+      "enabled": true,
+      "bytes": 869,
+      "rules": 23,
+      "counts": {
+        "HOST-SUFFIX": 21,
+        "HOST-KEYWORD": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 23,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 3,
+      "tag": "app-YouTube",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/YouTube-nonip.conf",
+      "enabled": true,
+      "bytes": 638,
+      "rules": 14,
+      "counts": {
+        "HOST": 2,
+        "HOST-SUFFIX": 11,
+        "HOST-KEYWORD": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 14,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 4,
+      "tag": "app-GitHub",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/GitHub-domainset.conf",
+      "enabled": true,
+      "bytes": 3241,
+      "rules": 66,
+      "counts": {
+        "HOST": 35,
+        "HOST-SUFFIX": 31
+      },
+      "ipCount": 0,
+      "nonIpCount": 66,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 5,
+      "tag": "app-Telegram",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Telegram-domainset.conf",
+      "enabled": true,
+      "bytes": 960,
+      "rules": 25,
+      "counts": {
+        "HOST": 2,
+        "HOST-SUFFIX": 23
+      },
+      "ipCount": 0,
+      "nonIpCount": 25,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 6,
+      "tag": "app-X",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/X-domainset.conf",
+      "enabled": true,
+      "bytes": 1046,
+      "rules": 27,
+      "counts": {
+        "HOST-SUFFIX": 27
+      },
+      "ipCount": 0,
+      "nonIpCount": 27,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 7,
+      "tag": "app-Facebook",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Facebook-domainset.conf",
+      "enabled": true,
+      "bytes": 19251,
+      "rules": 545,
+      "counts": {
+        "HOST-SUFFIX": 545
+      },
+      "ipCount": 0,
+      "nonIpCount": 545,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 8,
+      "tag": "app-Instagram",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Instagram-domainset.conf",
+      "enabled": true,
+      "bytes": 289,
+      "rules": 3,
+      "counts": {
+        "HOST-SUFFIX": 3
+      },
+      "ipCount": 0,
+      "nonIpCount": 3,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 9,
+      "tag": "app-Threads",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Threads-domainset.conf",
+      "enabled": true,
+      "bytes": 250,
+      "rules": 2,
+      "counts": {
+        "HOST-SUFFIX": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 2,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 10,
+      "tag": "app-WhatsApp",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/WhatsApp-domainset.conf",
+      "enabled": true,
+      "bytes": 554,
+      "rules": 11,
+      "counts": {
+        "HOST-SUFFIX": 11
+      },
+      "ipCount": 0,
+      "nonIpCount": 11,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 11,
+      "tag": "app-Netflix",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Netflix-nonip.conf",
+      "enabled": true,
+      "bytes": 1355,
+      "rules": 32,
+      "counts": {
+        "HOST-SUFFIX": 27,
+        "HOST-KEYWORD": 4,
+        "USER-AGENT": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 32,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 12,
+      "tag": "app-Disney",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Disney-nonip.conf",
+      "enabled": true,
+      "bytes": 6492,
+      "rules": 173,
+      "counts": {
+        "HOST-SUFFIX": 173
+      },
+      "ipCount": 0,
+      "nonIpCount": 173,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 13,
+      "tag": "app-HBOMax",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/HBO-nonip.conf",
+      "enabled": true,
+      "bytes": 2003,
+      "rules": 49,
+      "counts": {
+        "HOST-SUFFIX": 47,
+        "USER-AGENT": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 49,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 14,
+      "tag": "app-Hulu",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Hulu-nonip.conf",
+      "enabled": true,
+      "bytes": 2189,
+      "rules": 59,
+      "counts": {
+        "HOST": 2,
+        "HOST-SUFFIX": 57
+      },
+      "ipCount": 0,
+      "nonIpCount": 59,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 15,
+      "tag": "app-PrimeVideo",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/PrimeVideo-nonip.conf",
+      "enabled": true,
+      "bytes": 1161,
+      "rules": 26,
+      "counts": {
+        "HOST": 5,
+        "HOST-SUFFIX": 18,
+        "HOST-KEYWORD": 1,
+        "USER-AGENT": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 26,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 16,
+      "tag": "app-Paramount",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/ParamountPlus-nonip.conf",
+      "enabled": true,
+      "bytes": 847,
+      "rules": 20,
+      "counts": {
+        "HOST": 4,
+        "HOST-SUFFIX": 15,
+        "USER-AGENT": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 20,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 17,
+      "tag": "app-Spotify",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Spotify-nonip.conf",
+      "enabled": true,
+      "bytes": 1196,
+      "rules": 27,
+      "counts": {
+        "HOST": 4,
+        "HOST-SUFFIX": 21,
+        "HOST-KEYWORD": 1,
+        "USER-AGENT": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 27,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 18,
+      "tag": "app-TikTok",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/TikTok-nonip.conf",
+      "enabled": true,
+      "bytes": 2925,
+      "rules": 81,
+      "counts": {
+        "HOST": 14,
+        "HOST-SUFFIX": 60,
+        "HOST-KEYWORD": 7
+      },
+      "ipCount": 0,
+      "nonIpCount": 81,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 19,
+      "tag": "app-Twitch",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Twitch-nonip.conf",
+      "enabled": true,
+      "bytes": 1650,
+      "rules": 37,
+      "counts": {
+        "HOST": 27,
+        "HOST-SUFFIX": 9,
+        "HOST-KEYWORD": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 37,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 20,
+      "tag": "app-Steam",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Steam-domainset.conf",
+      "enabled": true,
+      "bytes": 1733,
+      "rules": 41,
+      "counts": {
+        "HOST": 12,
+        "HOST-SUFFIX": 29
+      },
+      "ipCount": 0,
+      "nonIpCount": 41,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 21,
+      "tag": "app-LINE",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/LINE-domainset.conf",
+      "enabled": true,
+      "bytes": 842,
+      "rules": 20,
+      "counts": {
+        "HOST-SUFFIX": 20
+      },
+      "ipCount": 0,
+      "nonIpCount": 20,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 22,
+      "tag": "app-PayPal",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/PayPal-nonip.conf",
+      "enabled": true,
+      "bytes": 9029,
+      "rules": 246,
+      "counts": {
+        "HOST-SUFFIX": 245,
+        "USER-AGENT": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 246,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 23,
+      "tag": "app-Suno",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Suno-domainset.conf",
+      "enabled": true,
+      "bytes": 240,
+      "rules": 2,
+      "counts": {
+        "HOST-SUFFIX": 2
+      },
+      "ipCount": 0,
+      "nonIpCount": 2,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 24,
+      "tag": "app-SiriAI",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/SiriAI-domainset.conf",
+      "enabled": true,
+      "bytes": 1009,
+      "rules": 21,
+      "counts": {
+        "HOST": 9,
+        "HOST-SUFFIX": 12
+      },
+      "ipCount": 0,
+      "nonIpCount": 21,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 25,
+      "tag": "app-Microsoft",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list",
+      "enabled": true,
+      "bytes": 27681,
+      "rules": 712,
+      "counts": {
+        "HOST": 41,
+        "HOST-SUFFIX": 663,
+        "HOST-WILDCARD": 1,
+        "HOST-KEYWORD": 4,
+        "USER-AGENT": 3
+      },
+      "ipCount": 0,
+      "nonIpCount": 712,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 26,
+      "tag": "app-Discord",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Discord/Discord.list",
+      "enabled": true,
+      "bytes": 1248,
+      "rules": 29,
+      "counts": {
+        "HOST-SUFFIX": 29
+      },
+      "ipCount": 0,
+      "nonIpCount": 29,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 27,
+      "tag": "app-Reddit",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Reddit/Reddit.list",
+      "enabled": true,
+      "bytes": 464,
+      "rules": 8,
+      "counts": {
+        "HOST-SUFFIX": 8
+      },
+      "ipCount": 0,
+      "nonIpCount": 8,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 28,
+      "tag": "app-LinkedIn",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/LinkedIn/LinkedIn.list",
+      "enabled": true,
+      "bytes": 589,
+      "rules": 12,
+      "counts": {
+        "HOST": 3,
+        "HOST-SUFFIX": 9
+      },
+      "ipCount": 0,
+      "nonIpCount": 12,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 29,
+      "tag": "app-Slack",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Slack/Slack.list",
+      "enabled": true,
+      "bytes": 510,
+      "rules": 11,
+      "counts": {
+        "HOST-SUFFIX": 11
+      },
+      "ipCount": 0,
+      "nonIpCount": 11,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 30,
+      "tag": "app-Notion",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Notion/Notion.list",
+      "enabled": true,
+      "bytes": 367,
+      "rules": 6,
+      "counts": {
+        "HOST": 1,
+        "HOST-SUFFIX": 5
+      },
+      "ipCount": 0,
+      "nonIpCount": 6,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 31,
+      "tag": "app-Figma",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Figma/Figma.list",
+      "enabled": true,
+      "bytes": 180,
+      "rules": 1,
+      "counts": {
+        "HOST-SUFFIX": 1
+      },
+      "ipCount": 0,
+      "nonIpCount": 1,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 32,
+      "tag": "app-Pinterest",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Pinterest/Pinterest.list",
+      "enabled": true,
+      "bytes": 976,
+      "rules": 23,
+      "counts": {
+        "HOST-SUFFIX": 23
+      },
+      "ipCount": 0,
+      "nonIpCount": 23,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 33,
+      "tag": "app-Epic",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Epic/Epic.list",
+      "enabled": true,
+      "bytes": 631,
+      "rules": 15,
+      "counts": {
+        "HOST-SUFFIX": 15
+      },
+      "ipCount": 0,
+      "nonIpCount": 15,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 34,
+      "tag": "CN-Domain",
+      "policy": "direct",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ChinaDomain.list",
+      "enabled": true,
+      "bytes": 546914,
+      "rules": 14605,
+      "counts": {
+        "HOST": 57,
+        "HOST-SUFFIX": 14208,
+        "HOST-KEYWORD": 1,
+        "IP-CIDR": 320,
+        "IP6-CIDR": 9,
+        "USER-AGENT": 10
+      },
+      "ipCount": 329,
+      "nonIpCount": 14276,
+      "firstIpLine": 14270,
+      "errors": []
+    },
+    {
+      "index": 35,
+      "tag": "Global-CDN",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/CDN.list",
+      "enabled": true,
+      "bytes": 142630,
+      "rules": 4783,
+      "counts": {
+        "HOST": 3468,
+        "HOST-SUFFIX": 1234,
+        "HOST-KEYWORD": 20,
+        "HOST-WILDCARD": 61
+      },
+      "ipCount": 0,
+      "nonIpCount": 4783,
+      "firstIpLine": -1,
+      "errors": []
+    },
+    {
+      "index": 36,
+      "tag": "AI-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/AI-ip.conf",
+      "enabled": true,
+      "bytes": 207,
+      "rules": 1,
+      "counts": {
+        "IP-CIDR": 1
+      },
+      "ipCount": 1,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 37,
+      "tag": "Google-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Google-ip.conf",
+      "enabled": true,
+      "bytes": 239,
+      "rules": 2,
+      "counts": {
+        "IP-CIDR": 2
+      },
+      "ipCount": 2,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 38,
+      "tag": "Telegram-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Telegram-ip.conf",
+      "enabled": true,
+      "bytes": 717,
+      "rules": 17,
+      "counts": {
+        "IP-CIDR": 12,
+        "IP6-CIDR": 5
+      },
+      "ipCount": 17,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 39,
+      "tag": "X-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/X-ip.conf",
+      "enabled": true,
+      "bytes": 424,
+      "rules": 8,
+      "counts": {
+        "IP-CIDR": 8
+      },
+      "ipCount": 8,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 40,
+      "tag": "Facebook-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Facebook-ip.conf",
+      "enabled": true,
+      "bytes": 1281,
+      "rules": 35,
+      "counts": {
+        "IP-CIDR": 35
+      },
+      "ipCount": 35,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 41,
+      "tag": "Netflix-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Netflix-ip.conf",
+      "enabled": true,
+      "bytes": 14290,
+      "rules": 434,
+      "counts": {
+        "IP-CIDR": 235,
+        "IP6-CIDR": 199
+      },
+      "ipCount": 434,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 42,
+      "tag": "Spotify-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Spotify-ip.conf",
+      "enabled": true,
+      "bytes": 213,
+      "rules": 1,
+      "counts": {
+        "IP-CIDR": 1
+      },
+      "ipCount": 1,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 43,
+      "tag": "Twitch-IP",
+      "policy": "proxy",
+      "url": "https://raw.githubusercontent.com/byyoshen/Blink/main/QuantumultX/Twitch-ip.conf",
+      "enabled": true,
+      "bytes": 548,
+      "rules": 12,
+      "counts": {
+        "IP-CIDR": 11,
+        "IP6-CIDR": 1
+      },
+      "ipCount": 12,
+      "nonIpCount": 0,
+      "firstIpLine": 6,
+      "errors": []
+    },
+    {
+      "index": 44,
+      "tag": "CN-IP",
+      "policy": "direct",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ChinaIP.list",
+      "enabled": true,
+      "bytes": 166397,
+      "rules": 5145,
+      "counts": {
+        "IP-CIDR": 3853,
+        "IP6-CIDR": 1292
+      },
+      "ipCount": 5145,
+      "nonIpCount": 0,
+      "firstIpLine": 4,
+      "errors": []
+    },
+    {
+      "index": 45,
+      "tag": "LAN",
+      "policy": "direct",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Lan.list",
+      "enabled": true,
+      "bytes": 368,
+      "rules": 14,
+      "counts": {
+        "HOST-SUFFIX": 3,
+        "IP-CIDR": 8,
+        "IP6-CIDR": 3
+      },
+      "ipCount": 11,
+      "nonIpCount": 3,
+      "firstIpLine": 7,
+      "errors": []
+    }
+  ],
+  "summary": {
+    "remoteAppsBlink": 24,
+    "remoteAppsBlackmatrix7": 9,
+    "remoteIpsBlink": 8,
+    "remoteCnIps": 2,
+    "localCnDomains": 454,
+    "localForeignDomains": 287,
+    "pass": 78,
+    "fail": 0,
+    "remoteTotal": 45,
+    "remoteRules": 27515,
+    "localRules": 758,
+    "remoteWithIp": [
+      {
+        "tag": "CN-Domain",
+        "ipCount": 329
+      },
+      {
+        "tag": "AI-IP",
+        "ipCount": 1
+      },
+      {
+        "tag": "Google-IP",
+        "ipCount": 2
+      },
+      {
+        "tag": "Telegram-IP",
+        "ipCount": 17
+      },
+      {
+        "tag": "X-IP",
+        "ipCount": 8
+      },
+      {
+        "tag": "Facebook-IP",
+        "ipCount": 35
+      },
+      {
+        "tag": "Netflix-IP",
+        "ipCount": 434
+      },
+      {
+        "tag": "Spotify-IP",
+        "ipCount": 1
+      },
+      {
+        "tag": "Twitch-IP",
+        "ipCount": 12
+      },
+      {
+        "tag": "CN-IP",
+        "ipCount": 5145
+      },
+      {
+        "tag": "LAN",
+        "ipCount": 11
+      }
+    ]
+  }
+}
